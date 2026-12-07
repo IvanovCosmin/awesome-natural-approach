@@ -104,6 +104,8 @@ Youtube playlist. It is worth checking the channel for more videos on both Itali
 
 [Tadoku books](https://tadoku.org/japanese/en/free-books-en/) Free japanese books for levels 1 to 5.
 
+[JLPT Read](https://jlptread.com/articles) Graded Japanese reading stories (N5–N1) with toggleable furigana, audio narration, and tap-to-lookup dictionary for comprehensible reading input.
+
 [ILYA FRANK’S READING METHOD](http://english.franklang.ru/index.php/japanese)
 "Books" with audio, first with explanations and literal translations and then without. Worth checking out. Available for Chinese, French, German, Italian, Japanese and Russian.
 
