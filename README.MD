@@ -215,6 +215,9 @@ Paid app. Has lots of videos translated in Spanish, French, Mandarin Chinese, Ge
 [Beelinguapp](https://www.beelinguapp.com/)
 Has texts in many languages, translated into english. Really great resource for reading, listening and translating. It has Spanish, English, German, Portuguese, Korean, French, Hindi, Russian, Turkish, Chinese, Arabic, Italian and Japanese. Has a paid version, but the free one is ok.
 
+[Library of Alexandria](https://libraryofalexandria.com/pages/learn-languages)
+200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial. Read any two languages side by side, with books graded Easy, Medium and Challenging. Disclosure: I work on it.
+
 [Drops](https://languagedrops.com/)
 Learn vocabulary using images. This may be good for more advanced users. I personally don't recommend buying it unless you are more advanced in the target language.
 
