@@ -224,6 +224,9 @@ Very useful because you can find transcripts of the talks in the target language
 Assimil
 Both the app and the books may help you a lot. It is worth trying.
 
+[Lingo Arena](https://lingo-arena.com/)
+App/Website for English and French (CEFR A1-C2) and Japanese (JLPT N5-N1). Level-matched listening and reading practice plus vocabulary, grammar, speaking and writing exercises, and real-time conversation by text or voice with AI corrections.
+
 
 
 
